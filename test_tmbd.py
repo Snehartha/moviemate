@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("API_KEY")
-url = f"https://api.themoviedb.org/3/movie/popular?api_key=bc97f8d9ede60e8e5d8b95146a901f76"
+url = f"https://api.themoviedb.org/3/movie/popular?api_key=bc******************************"
 
 
 response = requests.get(url)
